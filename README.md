@@ -1,4 +1,4 @@
-# Multi-Path Quantum Key Distribution Transport Protocol
+# Multi-Path Quantum Key Distribution Transport Protocol(MP-QKD-TP)
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
