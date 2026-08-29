@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Multi-Path Quantum Key Distribution Transport: A Four-Order Mathematical Framework with Provable Zero-Interruption"
+type: software
+title: "Multi-Path Quantum Key Distribution Transport: A Four-Order Mathematical Framework with Provable Zero-Interruption"
+repository-code: "https://github.com/MP-QKD-TP/Quantum-Key-Distribution-Transport-Protocol"
+version: v0.1.0
+date-released: 2026-08-29
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.21203/rs.3.rs-10507319/v1
+keywords:
+  - qkd
+  - quantum-cryptography
+  - quantum-network
+  - simulation
+  - transport-protocol

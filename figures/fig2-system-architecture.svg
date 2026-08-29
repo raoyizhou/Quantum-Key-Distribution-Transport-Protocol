@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 800" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#555555"/>
+    </marker>
+    <marker id="arrowG" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#2e7d32"/>
+    </marker>
+    <marker id="arrowO" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#e65100"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="40" y="30" font-size="16" font-weight="bold" fill="#222222">Protocol Architecture: Multi-Path QKD Transport with Four-Order Framework (Horizontal Data-Flow View)</text>
+
+  <!-- ===================== Layer 0 : Physical ===================== -->
+  <rect x="40" y="58" width="330" height="614" rx="5" fill="#e0f2f1" stroke="#00695c" stroke-width="1.4"/>
+  <text x="55" y="82" font-size="12" font-weight="bold" fill="#00695c">Layer 0 - Physical Layer</text>
+  <g>
+    <rect x="60" y="100" width="290" height="118" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="205" y="124" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">BB84 + Decoy States</text>
+    <text x="205" y="142" font-size="8" text-anchor="middle" fill="#444444">K independent fiber-optic paths</text>
+    <text x="205" y="158" font-size="8" text-anchor="middle" fill="#444444">sifting - EC (Cascade) - PA (Toeplitz)</text>
+    <text x="205" y="176" font-size="8" text-anchor="middle" fill="#444444">per-path QBER security processing</text>
+  </g>
+  <g>
+    <rect x="60" y="230" width="290" height="118" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="205" y="254" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">WDM Three-Mode Control</text>
+    <text x="205" y="272" font-size="8" text-anchor="middle" fill="#444444">Power / Normal / Throttling modes</text>
+    <text x="205" y="288" font-size="8" text-anchor="middle" fill="#444444">adapts physical-layer capacity</text>
+    <text x="205" y="306" font-size="8" text-anchor="middle" fill="#444444">driven by hot-pool dynamics</text>
+  </g>
+  <g>
+    <rect x="60" y="360" width="290" height="118" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="205" y="384" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Delay Baseline Detection</text>
+    <text x="205" y="402" font-size="8" text-anchor="middle" fill="#444444">tau = 0.1 tau_base threshold</text>
+    <text x="205" y="418" font-size="8" text-anchor="middle" fill="#444444">100% sensitivity</text>
+    <text x="205" y="436" font-size="8" text-anchor="middle" fill="#444444">zero false positives (tamper detect)</text>
+  </g>
+  <g>
+    <rect x="60" y="490" width="290" height="118" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="205" y="514" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Multi-Address Rotation (L4)</text>
+    <text x="205" y="532" font-size="8" text-anchor="middle" fill="#444444">N = 16 rotating addresses</text>
+    <text x="205" y="548" font-size="8" text-anchor="middle" fill="#444444">DoS hit probability = 1/N</text>
+    <text x="205" y="566" font-size="8" text-anchor="middle" fill="#444444">= 6.25% (defense-in-depth)</text>
+  </g>
+
+  <!-- ===================== Layer 1 : Transport ===================== -->
+  <rect x="400" y="58" width="330" height="614" rx="5" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.4"/>
+  <text x="415" y="82" font-size="12" font-weight="bold" fill="#2e7d32">Layer 1 - Transport Layer</text>
+  <g>
+    <rect x="420" y="100" width="290" height="150" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="565" y="124" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Multi-Path Concatenation</text>
+    <text x="565" y="142" font-size="8" text-anchor="middle" fill="#444444">per-path decoupling (Theorem 1)</text>
+    <text x="565" y="158" font-size="8" text-anchor="middle" fill="#444444">independent processing then</text>
+    <text x="565" y="174" font-size="8" text-anchor="middle" fill="#444444">bit-aligned concatenation</text>
+    <text x="565" y="192" font-size="8" text-anchor="middle" fill="#1b5e20">K_indep &gt;= K_concat</text>
+  </g>
+  <g>
+    <rect x="420" y="266" width="290" height="150" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="565" y="290" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Hot Pool</text>
+    <text x="565" y="308" font-size="8" text-anchor="middle" fill="#444444">real-time key supply</text>
+    <text x="565" y="324" font-size="8" text-anchor="middle" fill="#444444">F_hot(t): generation - consumption</text>
+    <text x="565" y="342" font-size="8" text-anchor="middle" fill="#444444">maintains &gt;= 10.2% capacity</text>
+  </g>
+  <g>
+    <rect x="420" y="432" width="290" height="150" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="565" y="456" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Cold Pool / OPES</text>
+    <text x="565" y="474" font-size="8" text-anchor="middle" fill="#444444">conditional zero-interruption (Thm 5)</text>
+    <text x="565" y="490" font-size="8" text-anchor="middle" fill="#444444">write-once - read-once - unidir</text>
+    <text x="565" y="508" font-size="8" text-anchor="middle" fill="#444444">under provisioning condition</text>
+    <text x="565" y="526" font-size="8" text-anchor="middle" fill="#004d40">+ physical forward secrecy</text>
+  </g>
+
+  <!-- ===================== Layer 2 : Mathematical ===================== -->
+  <rect x="760" y="58" width="330" height="614" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.4"/>
+  <text x="775" y="82" font-size="12" font-weight="bold" fill="#1565c0">Layer 2 - Four-Order Mathematical Framework</text>
+  <g>
+    <rect x="780" y="96" width="290" height="96" rx="3" fill="#e3f2fd" stroke="#1565c0"/>
+    <text x="925" y="118" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0d47a1">Theorem 1 (sec 6.1)</text>
+    <text x="925" y="136" font-size="8" text-anchor="middle" fill="#333333">Jensen decoupling</text>
+    <text x="925" y="154" font-size="8" text-anchor="middle" fill="#333333">per-path processing dominance</text>
+    <text x="925" y="174" font-size="8" text-anchor="middle" fill="#0d47a1">K_indep &gt;= K_concat</text>
+  </g>
+  <g>
+    <rect x="780" y="200" width="290" height="96" rx="3" fill="#e8f5e9" stroke="#2e7d32"/>
+    <text x="925" y="222" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1b5e20">Theorem 2 (sec 6.2)</text>
+    <text x="925" y="240" font-size="8" text-anchor="middle" fill="#333333">Shadow-price allocation</text>
+    <text x="925" y="258" font-size="8" text-anchor="middle" fill="#333333">closed-form weights</text>
+    <text x="925" y="278" font-size="8" text-anchor="middle" fill="#1b5e20">w_i* prop 1/lambda_i</text>
+  </g>
+  <g>
+    <rect x="780" y="304" width="290" height="96" rx="3" fill="#f3e5f5" stroke="#6a1b9a"/>
+    <text x="925" y="326" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#4a148c">Theorem 3 (sec 6.3)</text>
+    <text x="925" y="344" font-size="8" text-anchor="middle" fill="#333333">LDP hot-buffer bound</text>
+    <text x="925" y="362" font-size="8" text-anchor="middle" fill="#333333">lower bound on B_hot</text>
+    <text x="925" y="382" font-size="8" text-anchor="middle" fill="#4a148c">Lambda'(theta*)=B_hot/dt</text>
+  </g>
+  <g>
+    <rect x="780" y="408" width="290" height="96" rx="3" fill="#f3e5f5" stroke="#6a1b9a"/>
+    <text x="925" y="430" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#4a148c">Theorem 4 (sec 6.4)</text>
+    <text x="925" y="448" font-size="8" text-anchor="middle" fill="#333333">Subexponential heavy-tail</text>
+    <text x="925" y="466" font-size="8" text-anchor="middle" fill="#333333">extension of buffer bound</text>
+    <text x="925" y="486" font-size="8" text-anchor="middle" fill="#4a148c">Pareto alpha=1.5 bound</text>
+  </g>
+  <g>
+    <rect x="780" y="512" width="290" height="96" rx="3" fill="#e0f2f1" stroke="#00695c"/>
+    <text x="925" y="534" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#004d40">Theorem 5 (sec 6.5)</text>
+    <text x="925" y="552" font-size="8" text-anchor="middle" fill="#333333">OPES zero-interruption</text>
+    <text x="925" y="570" font-size="8" text-anchor="middle" fill="#333333">P(interruption)=0</text>
+    <text x="925" y="590" font-size="8" text-anchor="middle" fill="#004d40">+ physical forward secrecy</text>
+  </g>
+  <rect x="780" y="620" width="290" height="40" rx="3" fill="#c8e6c9" stroke="#2e7d32"/>
+  <text x="925" y="645" font-size="9" font-weight="bold" text-anchor="middle" fill="#1b5e20">Composable security  eps_total &lt;= 4e-9</text>
+
+  <!-- ===================== Layer 3 : Application ===================== -->
+  <rect x="1120" y="58" width="340" height="614" rx="5" fill="#ede7f6" stroke="#4527a0" stroke-width="1.4"/>
+  <text x="1135" y="82" font-size="12" font-weight="bold" fill="#4527a0">Layer 3 - Application Layer</text>
+  <g>
+    <rect x="1140" y="100" width="300" height="150" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="1290" y="124" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">alpha-Parameter Selection</text>
+    <text x="1290" y="142" font-size="8" text-anchor="middle" fill="#444444">alpha=255 pure quantum OTP</text>
+    <text x="1290" y="158" font-size="8" text-anchor="middle" fill="#444444">alpha=0 Kyber-768</text>
+    <text x="1290" y="176" font-size="8" text-anchor="middle" fill="#444444">adaptive hybrid for</text>
+    <text x="1290" y="192" font-size="8" text-anchor="middle" fill="#444444">intermediate strength</text>
+  </g>
+  <g>
+    <rect x="1140" y="266" width="300" height="150" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="1290" y="290" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Matrix-Encoded Data</text>
+    <text x="1290" y="308" font-size="8" text-anchor="middle" fill="#444444">2-D fragmentation across paths</text>
+    <text x="1290" y="324" font-size="8" text-anchor="middle" fill="#444444">K/2 row-loss tolerance</text>
+    <text x="1290" y="342" font-size="8" text-anchor="middle" fill="#444444">PowerPaint PSNR &gt;= 28 dB</text>
+    <text x="1290" y="358" font-size="8" text-anchor="middle" fill="#444444">up to 50% path loss</text>
+  </g>
+  <g>
+    <rect x="1140" y="432" width="300" height="150" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="1290" y="456" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">End-to-End Services</text>
+    <text x="1290" y="474" font-size="8" text-anchor="middle" fill="#444444">high-security voice</text>
+    <text x="1290" y="490" font-size="8" text-anchor="middle" fill="#444444">real-time control</text>
+    <text x="1290" y="508" font-size="8" text-anchor="middle" fill="#444444">bulk data transfer</text>
+    <text x="1290" y="526" font-size="8" text-anchor="middle" fill="#444444">consume secure keys</text>
+  </g>
+
+  <!-- ===================== Inter-layer key/data flow (left -> right) ===================== -->
+  <text x="372" y="44" font-size="8.5" text-anchor="middle" fill="#555555">secure key flow</text>
+  <line x1="372" y1="350" x2="398" y2="350" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="732" y="44" font-size="8.5" text-anchor="middle" fill="#555555">theorem guarantees</text>
+  <line x1="732" y1="350" x2="758" y2="350" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="1092" y="44" font-size="8.5" text-anchor="middle" fill="#555555">key material</text>
+  <line x1="1092" y1="350" x2="1118" y2="350" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ===================== Control feedback (right -> left, dashed) ===================== -->
+  <text x="745" y="700" font-size="8.5" text-anchor="middle" fill="#e65100">control feedback: Application alpha -&gt; Hot-pool dynamics -&gt; WDM mode change (Physical)</text>
+  <line x1="1120" y1="690" x2="385" y2="690" stroke="#e65100" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arrowO)"/>
+
+  <!-- ===================== Defense-in-depth bottom strip ===================== -->
+  <rect x="40" y="718" width="1420" height="62" rx="5" fill="#fff3e0" stroke="#e65100" stroke-width="1.2"/>
+  <text x="55" y="742" font-size="10" font-weight="bold" fill="#bf360c">Defense-in-depth (spans all four layers):</text>
+  <text x="55" y="762" font-size="9" fill="#444444">L1 OPES cold pool (conditional zero-interruption)  -  L2 Delay-baseline tamper detection (100% sensitivity)  -  L3 Matrix restoration (K/2 path-loss tolerance)  -  L4 Multi-address rotation (DoS hit 1/N = 6.25%)</text>
+</svg>

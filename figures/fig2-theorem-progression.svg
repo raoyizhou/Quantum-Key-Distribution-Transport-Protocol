@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="Arial,Helvetica,sans-serif" font-size="12">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#555"/>
+    </marker>
+    <marker id="arrowDash" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#999"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="600" fill="white"/>
+
+  <!-- Title -->
+  <text x="500" y="26" text-anchor="middle" font-weight="bold" font-size="15">Figure 3: Four-Order Progressive Mathematical Framework</text>
+
+  <!-- ===== Row 1: Theorems 1-2-3-4 (horizontal chain, wide gaps) ===== -->
+
+  <!-- Theorem 1: Decoupling (Blue = physical) -->
+  <rect x="15" y="46" width="190" height="112" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="110" y="64" text-anchor="middle" font-weight="bold" font-size="11" fill="#1565c0">Theorem 1 (sec 5.1)</text>
+  <rect x="25" y="72" width="170" height="3" rx="1" fill="#1565c0" opacity="0.3"/>
+  <text x="110" y="90" text-anchor="middle" font-size="10">Decoupling Upper Bound</text>
+  <text x="110" y="106" text-anchor="middle" font-size="9" fill="#424242">Jensen ineq. on h2(x)</text>
+  <text x="110" y="121" text-anchor="middle" font-size="9" fill="#424242">K_indep &gt;= K_concat</text>
+  <text x="110" y="139" text-anchor="middle" font-size="9" font-style="italic" fill="#555">Why independent per-path</text>
+  <text x="110" y="153" text-anchor="middle" font-size="9" font-style="italic" fill="#555">processing is necessary</text>
+
+  <!-- Theorem 2: Allocation (Green = optimality) -->
+  <rect x="275" y="46" width="190" height="112" rx="5" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="370" y="64" text-anchor="middle" font-weight="bold" font-size="11" fill="#2e7d32">Theorem 2 (sec 5.2)</text>
+  <rect x="285" y="72" width="170" height="3" rx="1" fill="#2e7d32" opacity="0.3"/>
+  <text x="370" y="90" text-anchor="middle" font-size="10">Shadow Price Allocation</text>
+  <text x="370" y="106" text-anchor="middle" font-size="9" fill="#424242">KKT: lambda_i = -dP_i/dF_hot</text>
+  <text x="370" y="121" text-anchor="middle" font-size="9" fill="#424242">Convex opt., unique global max</text>
+  <text x="370" y="139" text-anchor="middle" font-size="9" font-style="italic" fill="#555">How to allocate traffic</text>
+  <text x="370" y="153" text-anchor="middle" font-size="9" font-style="italic" fill="#555">across paths</text>
+
+  <!-- Theorem 3: LDP Buffer (Purple = pool) -->
+  <rect x="535" y="46" width="190" height="112" rx="5" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.5"/>
+  <text x="630" y="64" text-anchor="middle" font-weight="bold" font-size="11" fill="#6a1b9a">Theorem 3 (sec 5.3)</text>
+  <rect x="545" y="72" width="170" height="3" rx="1" fill="#6a1b9a" opacity="0.3"/>
+  <text x="630" y="90" text-anchor="middle" font-size="10">LDP Hot Buffer Bound</text>
+  <text x="630" y="106" text-anchor="middle" font-size="9" fill="#424242">B_hot = log(1/eps)/theta*</text>
+  <text x="630" y="121" text-anchor="middle" font-size="9" fill="#424242">Cramer-Lundberg saddle pt</text>
+  <text x="630" y="139" text-anchor="middle" font-size="9" font-style="italic" fill="#555">Minimum buffer capacity</text>
+  <text x="630" y="153" text-anchor="middle" font-size="9" font-style="italic" fill="#555">against transient shocks</text>
+
+  <!-- Theorem 4: Heavy-Tail Extension (Pink dashed = failure extension) -->
+  <rect x="795" y="46" width="190" height="112" rx="5" fill="#fce4ec" stroke="#c62828" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="890" y="64" text-anchor="middle" font-weight="bold" font-size="11" fill="#c62828">Theorem 4 (sec 5.3)</text>
+  <rect x="805" y="72" width="170" height="3" rx="1" fill="#c62828" opacity="0.3"/>
+  <text x="890" y="90" text-anchor="middle" font-size="10">Heavy-Tail Extension</text>
+  <text x="890" y="106" text-anchor="middle" font-size="9" fill="#424242">Subexponential class S</text>
+  <text x="890" y="121" text-anchor="middle" font-size="9" fill="#424242">B_hot ~ (1/eps)^(1/(alpha-1))</text>
+  <text x="890" y="139" text-anchor="middle" font-size="9" font-style="italic" fill="#c62828">When Cramer condition fails</text>
+  <text x="890" y="153" text-anchor="middle" font-size="9" font-style="italic" fill="#c62828">buffer still bounded</text>
+
+  <!-- Chain arrows -->
+  <line x1="205" y1="102" x2="275" y2="102" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="240" y="96" text-anchor="middle" font-size="7" fill="#555">Paths produce</text>
+  <text x="240" y="114" text-anchor="middle" font-size="7" fill="#555">independent streams</text>
+  <line x1="465" y1="102" x2="535" y2="102" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="500" y="96" text-anchor="middle" font-size="7" fill="#555">Per-path load</text>
+  <text x="500" y="114" text-anchor="middle" font-size="7" fill="#555">C_i(t) determined</text>
+  <line x1="725" y1="102" x2="795" y2="102" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="760" y="97" text-anchor="middle" font-size="7" fill="#c62828">Cramer fails</text>
+
+  <!-- ===== Row 2: Theorem 5 (OPES capstone, Teal) ===== -->
+  <rect x="270" y="185" width="460" height="120" rx="5" fill="#e0f2f1" stroke="#00695c" stroke-width="1.5"/>
+  <text x="500" y="203" text-anchor="middle" font-weight="bold" font-size="12" fill="#00695c">Theorem 5 (sec 5.4)</text>
+  <rect x="280" y="211" width="440" height="3" rx="1" fill="#00695c" opacity="0.3"/>
+  <text x="500" y="231" text-anchor="middle" font-size="10">OPES Conditional Zero-Interruption</text>
+  <text x="500" y="248" text-anchor="middle" font-size="9" fill="#424242">P(interrupt) = 0 under OPES axioms</text>
+  <text x="500" y="263" text-anchor="middle" font-size="9" fill="#424242">Conditional on provisioning</text>
+  <text x="500" y="285" text-anchor="middle" font-size="9" font-style="italic" fill="#555">Physical one-way backup</text>
+  <text x="500" y="299" text-anchor="middle" font-size="9" font-style="italic" fill="#555">provides terminal safeguard</text>
+
+  <!-- T3 -> T5 (buffer exhausted) -->
+  <line x1="630" y1="158" x2="630" y2="185" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="645" y="172" font-size="7" fill="#555">Buffer exhausted</text>
+  <!-- T4 -> T5 (heavy-tail still bounded) : orthogonal polyline, no diagonal -->
+  <path d="M890,158 L890,172 L710,172 L710,185" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="800" y="167" text-anchor="middle" font-size="7" fill="#c62828">Heavy-tail</text>
+
+  <!-- ===== Row 3: Engineering Instantiations ===== -->
+  <!-- Eng 1: Multi-Threaded Key Gen (Blue) -->
+  <rect x="30" y="400" width="200" height="78" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="130" y="418" text-anchor="middle" font-weight="bold" font-size="9" fill="#1565c0">sec 4.1: Multi-Threaded</text>
+  <rect x="40" y="425" width="80" height="22" rx="3" fill="#bbdefb" stroke="#1565c0"/><text x="80" y="440" text-anchor="middle" font-size="9">Key Gen</text>
+  <rect x="130" y="425" width="90" height="22" rx="3" fill="#bbdefb" stroke="#1565c0"/><text x="175" y="440" text-anchor="middle" font-size="9">Reconcile</text>
+  <text x="130" y="468" text-anchor="middle" font-size="8" fill="#555">+ sec 4.4</text>
+
+  <!-- Eng 2: WDM + Traffic Split (Orange) -->
+  <rect x="250" y="400" width="200" height="78" rx="5" fill="#fff3e0" stroke="#e65100" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="350" y="418" text-anchor="middle" font-weight="bold" font-size="9" fill="#e65100">sec 4.2: WDM Control</text>
+  <rect x="260" y="425" width="80" height="22" rx="3" fill="#ffe0b2" stroke="#e65100"/><text x="300" y="440" text-anchor="middle" font-size="9">WDM Mode</text>
+  <rect x="350" y="425" width="90" height="22" rx="3" fill="#ffe0b2" stroke="#e65100"/><text x="395" y="440" text-anchor="middle" font-size="9">Traffic Split</text>
+  <text x="350" y="468" text-anchor="middle" font-size="8" fill="#555">+ sec 4.3, 4.4</text>
+
+  <!-- Eng 3: Buffer Thresholds (Purple) -->
+  <rect x="470" y="400" width="200" height="78" rx="5" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="570" y="418" text-anchor="middle" font-weight="bold" font-size="9" fill="#6a1b9a">sec 4.2: Buffer Thresholds</text>
+  <rect x="480" y="425" width="55" height="22" rx="3" fill="#e1bee7" stroke="#6a1b9a"/><text x="507" y="440" text-anchor="middle" font-size="8">Power</text>
+  <rect x="542" y="425" width="55" height="22" rx="3" fill="#e1bee7" stroke="#6a1b9a"/><text x="569" y="440" text-anchor="middle" font-size="8">Normal</text>
+  <rect x="604" y="425" width="55" height="22" rx="3" fill="#e1bee7" stroke="#6a1b9a"/><text x="631" y="440" text-anchor="middle" font-size="8">Throttle</text>
+  <text x="570" y="468" text-anchor="middle" font-size="8" fill="#555">+ sec 4.3: Demand Shaping</text>
+
+  <!-- Eng 4: Cold Pool + DoS + Relay (Teal) -->
+  <rect x="690" y="400" width="280" height="78" rx="5" fill="#e0f2f1" stroke="#00695c" stroke-width="1" stroke-dasharray="4,2"/>
+  <text x="830" y="418" text-anchor="middle" font-weight="bold" font-size="9" fill="#00695c">sec 4.2: Cold Pool Recovery</text>
+  <rect x="700" y="425" width="80" height="22" rx="3" fill="#b2dfdb" stroke="#00695c"/><text x="740" y="440" text-anchor="middle" font-size="9">Cold Pool</text>
+  <rect x="790" y="425" width="80" height="22" rx="3" fill="#b2dfdb" stroke="#00695c"/><text x="830" y="440" text-anchor="middle" font-size="9">DoS Defense</text>
+  <rect x="880" y="425" width="80" height="22" rx="3" fill="#b2dfdb" stroke="#00695c"/><text x="920" y="440" text-anchor="middle" font-size="9">XOR Relay</text>
+  <text x="830" y="468" text-anchor="middle" font-size="8" fill="#555">+ sec 4.5, 4.6</text>
+
+  <!-- Bus connector: T5 -> each of the 4 engineering boxes (unambiguous) -->
+  <line x1="500" y1="305" x2="500" y2="382" stroke="#999" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <line x1="130" y1="382" x2="830" y2="382" stroke="#999" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <line x1="130" y1="382" x2="130" y2="400" stroke="#999" stroke-width="1.2" stroke-dasharray="4,2" marker-end="url(#arrowDash)"/>
+  <line x1="350" y1="382" x2="350" y2="400" stroke="#999" stroke-width="1.2" stroke-dasharray="4,2" marker-end="url(#arrowDash)"/>
+  <line x1="570" y1="382" x2="570" y2="400" stroke="#999" stroke-width="1.2" stroke-dasharray="4,2" marker-end="url(#arrowDash)"/>
+  <line x1="830" y1="382" x2="830" y2="400" stroke="#999" stroke-width="1.2" stroke-dasharray="4,2" marker-end="url(#arrowDash)"/>
+  <text x="500" y="378" text-anchor="middle" font-size="8" fill="#555">Engineering instantiations (Sec. 4.1&#8211;4.6)</text>
+
+  <!-- ===== Bottom Legend ===== -->
+  <rect x="30" y="505" width="940" height="58" rx="5" fill="#fafafa" stroke="#ddd"/>
+  <rect x="45" y="515" width="18" height="12" rx="2" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/><text x="70" y="526" font-size="9">Blue = physical / decoupling</text>
+  <rect x="300" y="515" width="18" height="12" rx="2" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/><text x="325" y="526" font-size="9">Green = optimality</text>
+  <rect x="540" y="515" width="18" height="12" rx="2" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.5"/><text x="565" y="526" font-size="9">Purple = buffer / pool</text>
+  <rect x="770" y="515" width="18" height="12" rx="2" fill="#fce4ec" stroke="#c62828" stroke-width="1.5" stroke-dasharray="3,2"/><text x="795" y="526" font-size="9">Pink dashed = failure-extension</text>
+  <rect x="45" y="539" width="18" height="3" rx="1" fill="#555"/><text x="70" y="551" font-size="9">Solid arrow = logical deduction</text>
+  <rect x="300" y="539" width="18" height="3" rx="1" fill="#999" stroke="#999" stroke-dasharray="3,2"/><text x="325" y="551" font-size="9">Dashed arrow = engineering instantiation</text>
+</svg>

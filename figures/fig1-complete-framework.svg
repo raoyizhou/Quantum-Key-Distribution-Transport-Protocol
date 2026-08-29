@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#555555"/>
+    </marker>
+    <marker id="arrowG" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#2e7d32"/>
+    </marker>
+    <marker id="arrowO" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#e65100"/>
+    </marker>
+    <marker id="arrowD" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#999999"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="190" y="28" font-size="16" font-weight="bold" fill="#222222">Complete Multi-Path QKD Transport Protocol Framework (Four Layers)</text>
+
+  <!-- ===== Green theorem-progression chain (top) ===== -->
+  <rect x="190" y="44" width="1192" height="58" rx="5" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.2"/>
+  <text x="200" y="58" font-size="9" font-weight="bold" fill="#2e7d32">Theorem progression (green horizontal chain):</text>
+  <g>
+    <rect x="215" y="62" width="200" height="34" rx="3" fill="#ffffff" stroke="#2e7d32"/>
+    <text x="315" y="76" font-size="9" font-weight="bold" text-anchor="middle" fill="#2e7d32">pi1 Decoupling</text>
+    <text x="315" y="90" font-size="8" text-anchor="middle" fill="#444444">(Theorem 1)</text>
+  </g>
+  <g>
+    <rect x="455" y="62" width="200" height="34" rx="3" fill="#ffffff" stroke="#2e7d32"/>
+    <text x="555" y="76" font-size="9" font-weight="bold" text-anchor="middle" fill="#2e7d32">pi2 Allocation</text>
+    <text x="555" y="90" font-size="8" text-anchor="middle" fill="#444444">(Theorem 2)</text>
+  </g>
+  <g>
+    <rect x="695" y="62" width="200" height="34" rx="3" fill="#ffffff" stroke="#2e7d32"/>
+    <text x="795" y="76" font-size="9" font-weight="bold" text-anchor="middle" fill="#2e7d32">pi3 Buffer</text>
+    <text x="795" y="90" font-size="8" text-anchor="middle" fill="#444444">(Theorems 3-4)</text>
+  </g>
+  <g>
+    <rect x="935" y="62" width="200" height="34" rx="3" fill="#ffffff" stroke="#2e7d32"/>
+    <text x="1035" y="76" font-size="9" font-weight="bold" text-anchor="middle" fill="#2e7d32">pi4 Zero-Interrupt I/O</text>
+    <text x="1035" y="90" font-size="8" text-anchor="middle" fill="#444444">(Theorem 5)</text>
+  </g>
+  <g>
+    <rect x="1175" y="62" width="190" height="34" rx="3" fill="#c8e6c9" stroke="#2e7d32"/>
+    <text x="1270" y="76" font-size="9" font-weight="bold" text-anchor="middle" fill="#1b5e20">Composable</text>
+    <text x="1270" y="90" font-size="8" text-anchor="middle" fill="#1b5e20">eps_total &lt;= 4e-9</text>
+  </g>
+  <line x1="415" y1="79" x2="453" y2="79" stroke="#2e7d32" stroke-width="1.4" marker-end="url(#arrowG)"/>
+  <line x1="655" y1="79" x2="693" y2="79" stroke="#2e7d32" stroke-width="1.4" marker-end="url(#arrowG)"/>
+  <line x1="895" y1="79" x2="933" y2="79" stroke="#2e7d32" stroke-width="1.4" marker-end="url(#arrowG)"/>
+  <line x1="1135" y1="79" x2="1173" y2="79" stroke="#2e7d32" stroke-width="1.4" marker-end="url(#arrowG)"/>
+
+  <!-- ===== Layer 3: Application ===== -->
+  <rect x="190" y="114" width="1192" height="144" rx="5" fill="#ede7f6" stroke="#4527a0" stroke-width="1.4"/>
+  <text x="205" y="132" font-size="11" font-weight="bold" fill="#4527a0">Layer 3 - Application Layer</text>
+  <g>
+    <rect x="215" y="160" width="545" height="84" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="487" y="182" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">alpha-Parameter Selection</text>
+    <text x="487" y="198" font-size="8" text-anchor="middle" fill="#444444">alpha=255 (pure quantum OTP) / alpha=0 (Kyber-768)</text>
+    <text x="487" y="212" font-size="8" text-anchor="middle" fill="#444444">adaptive hybrid for intermediate strength</text>
+  </g>
+  <g>
+    <rect x="784" y="160" width="545" height="84" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="1056" y="182" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Matrix-Encoded Data</text>
+    <text x="1056" y="198" font-size="8" text-anchor="middle" fill="#444444">2-D fragmentation across paths; PowerPaint restoration</text>
+    <text x="1056" y="212" font-size="8" text-anchor="middle" fill="#444444">PSNR &gt;= 28 dB at up to 50% row loss</text>
+  </g>
+
+  <!-- ===== Layer 2: Mathematical Framework ===== -->
+  <rect x="190" y="270" width="1192" height="208" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.4"/>
+  <text x="205" y="288" font-size="11" font-weight="bold" fill="#1565c0">Layer 2 - Four-Order Mathematical Framework (5 theorems + composable security)</text>
+  <g>
+    <rect x="215" y="320" width="210" height="120" rx="3" fill="#e3f2fd" stroke="#1565c0"/>
+    <text x="320" y="342" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0d47a1">Theorem 1 (sec 6.1)</text>
+    <text x="320" y="362" font-size="8" text-anchor="middle" fill="#333333">Jensen decoupling</text>
+    <text x="320" y="378" font-size="8" text-anchor="middle" fill="#333333">per-path processing</text>
+    <text x="320" y="400" font-size="8.5" text-anchor="middle" fill="#0d47a1">K_indep &gt;= K_concat</text>
+  </g>
+  <g>
+    <rect x="441" y="320" width="210" height="120" rx="3" fill="#e8f5e9" stroke="#2e7d32"/>
+    <text x="546" y="342" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1b5e20">Theorem 2 (sec 6.2)</text>
+    <text x="546" y="362" font-size="8" text-anchor="middle" fill="#333333">Shadow-price alloc.</text>
+    <text x="546" y="378" font-size="8" text-anchor="middle" fill="#333333">closed-form weights</text>
+    <text x="546" y="400" font-size="8.5" text-anchor="middle" fill="#1b5e20">w_i* prop 1/lambda_i</text>
+  </g>
+  <g>
+    <rect x="667" y="320" width="210" height="120" rx="3" fill="#f3e5f5" stroke="#6a1b9a"/>
+    <text x="772" y="342" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#4a148c">Theorem 3 (sec 6.3)</text>
+    <text x="772" y="362" font-size="8" text-anchor="middle" fill="#333333">LDP hot-buffer</text>
+    <text x="772" y="378" font-size="8" text-anchor="middle" fill="#333333">lower bound</text>
+    <text x="772" y="400" font-size="8.5" text-anchor="middle" fill="#4a148c">Lambda_p'(theta*)=B_hot/dt</text>
+  </g>
+  <g>
+    <rect x="893" y="320" width="210" height="120" rx="3" fill="#f3e5f5" stroke="#6a1b9a"/>
+    <text x="998" y="342" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#4a148c">Theorem 4 (sec 6.4)</text>
+    <text x="998" y="362" font-size="8" text-anchor="middle" fill="#333333">Subexponential</text>
+    <text x="998" y="378" font-size="8" text-anchor="middle" fill="#333333">heavy-tail extension</text>
+    <text x="998" y="400" font-size="8.5" text-anchor="middle" fill="#4a148c">Pareto alpha=1.5 bound</text>
+  </g>
+  <g>
+    <rect x="1119" y="320" width="210" height="120" rx="3" fill="#e0f2f1" stroke="#00695c"/>
+    <text x="1224" y="342" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#004d40">Theorem 5 (sec 6.5)</text>
+    <text x="1224" y="362" font-size="8" text-anchor="middle" fill="#333333">OPES zero-interrupt</text>
+    <text x="1224" y="378" font-size="8" text-anchor="middle" fill="#333333">P(interruption)=0</text>
+    <text x="1224" y="400" font-size="8" text-anchor="middle" fill="#004d40">+ physical fwd secrecy</text>
+  </g>
+  <text x="205" y="462" font-size="8.5" fill="#0d47a1">Formal security analysis: composable hybrid security  eps_total &lt;= 4 x 10^-9  (finite-key BB84 + Kyber CCA2 + multi-path independence)</text>
+
+  <!-- ===== Layer 1: Transport ===== -->
+  <rect x="190" y="490" width="1192" height="144" rx="5" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.4"/>
+  <text x="205" y="508" font-size="11" font-weight="bold" fill="#2e7d32">Layer 1 - Transport Layer</text>
+  <g>
+    <rect x="215" y="520" width="262" height="96" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="346" y="542" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Dynamic alpha Hybrid</text>
+    <text x="346" y="558" font-size="8" text-anchor="middle" fill="#444444">S3 OTP (alpha=255) +</text>
+    <text x="346" y="572" font-size="8" text-anchor="middle" fill="#444444">S2 Kyber-768 (alpha=0)</text>
+  </g>
+  <g>
+    <rect x="499" y="520" width="262" height="96" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="630" y="542" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">SegmentGroup NACK</text>
+    <text x="630" y="558" font-size="8" text-anchor="middle" fill="#444444">selective retransmission;</text>
+    <text x="630" y="572" font-size="8" text-anchor="middle" fill="#444444">-60-80% key waste</text>
+  </g>
+  <g>
+    <rect x="783" y="520" width="262" height="96" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="914" y="542" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Matrix Multi-Path Tx</text>
+    <text x="914" y="558" font-size="8" text-anchor="middle" fill="#444444">PowerPaint PSNR &gt;= 28 dB,</text>
+    <text x="914" y="572" font-size="8" text-anchor="middle" fill="#444444">up to 50% row loss</text>
+  </g>
+  <g>
+    <rect x="1067" y="520" width="262" height="96" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="1198" y="542" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">OPES Cold Pool</text>
+    <text x="1198" y="558" font-size="8" text-anchor="middle" fill="#444444">conditional zero-interruption</text>
+    <text x="1198" y="572" font-size="8" text-anchor="middle" fill="#444444">(under provisioning cond.)</text>
+  </g>
+
+  <!-- ===== Layer 0: Physical ===== -->
+  <rect x="190" y="646" width="1192" height="144" rx="5" fill="#e0f2f1" stroke="#00695c" stroke-width="1.4"/>
+  <text x="205" y="664" font-size="11" font-weight="bold" fill="#00695c">Layer 0 - Physical Layer</text>
+  <g>
+    <rect x="215" y="670" width="262" height="96" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="346" y="692" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">BB84 + Decoy States</text>
+    <text x="346" y="708" font-size="8" text-anchor="middle" fill="#444444">K independent</text>
+    <text x="346" y="722" font-size="8" text-anchor="middle" fill="#444444">fiber-optic paths</text>
+  </g>
+  <g>
+    <rect x="499" y="670" width="262" height="96" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="630" y="692" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">WDM Three-Mode</text>
+    <text x="630" y="708" font-size="8" text-anchor="middle" fill="#444444">Power / Normal /</text>
+    <text x="630" y="722" font-size="8" text-anchor="middle" fill="#444444">Throttling control</text>
+  </g>
+  <g>
+    <rect x="783" y="670" width="262" height="96" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="914" y="692" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Delay Baseline Detect.</text>
+    <text x="914" y="708" font-size="8" text-anchor="middle" fill="#444444">tau = 0.1 d_base;</text>
+    <text x="914" y="722" font-size="8" text-anchor="middle" fill="#444444">100% sensitivity</text>
+  </g>
+  <g>
+    <rect x="1067" y="670" width="262" height="96" rx="3" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="1198" y="692" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#222222">Multi-Address Rotation</text>
+    <text x="1198" y="708" font-size="8" text-anchor="middle" fill="#444444">N=16 addresses;</text>
+    <text x="1198" y="722" font-size="8" text-anchor="middle" fill="#444444">DoS hit 1/N = 6.25%</text>
+  </g>
+
+  <!-- ===== Defence-in-depth chain (left) ===== -->
+  <text x="24" y="106" font-size="9" font-weight="bold" fill="#e65100">Defence-in-depth</text>
+  <g>
+    <rect x="24" y="141" width="156" height="90" rx="3" fill="#ffe0b2" stroke="#e65100"/>
+    <text x="102" y="165" font-size="9" font-weight="bold" text-anchor="middle" fill="#bf360c">L4 Multi-Address</text>
+    <text x="102" y="179" font-size="9" font-weight="bold" text-anchor="middle" fill="#bf360c">Rotation</text>
+    <text x="102" y="197" font-size="8" text-anchor="middle" fill="#444444">DoS hit 1/N</text>
+    <text x="102" y="211" font-size="8" text-anchor="middle" fill="#444444">= 6.25%</text>
+  </g>
+  <g>
+    <rect x="24" y="329" width="156" height="90" rx="3" fill="#ffe0b2" stroke="#e65100"/>
+    <text x="102" y="353" font-size="9" font-weight="bold" text-anchor="middle" fill="#bf360c">L3 Matrix</text>
+    <text x="102" y="367" font-size="9" font-weight="bold" text-anchor="middle" fill="#bf360c">Restoration</text>
+    <text x="102" y="385" font-size="8" text-anchor="middle" fill="#444444">tolerates K/2</text>
+    <text x="102" y="399" font-size="8" text-anchor="middle" fill="#444444">path loss</text>
+  </g>
+  <g>
+    <rect x="24" y="517" width="156" height="90" rx="3" fill="#ffe0b2" stroke="#e65100"/>
+    <text x="102" y="541" font-size="9" font-weight="bold" text-anchor="middle" fill="#bf360c">L2 Delay</text>
+    <text x="102" y="555" font-size="9" font-weight="bold" text-anchor="middle" fill="#bf360c">Baseline</text>
+    <text x="102" y="573" font-size="8" text-anchor="middle" fill="#444444">tamper</text>
+    <text x="102" y="587" font-size="8" text-anchor="middle" fill="#444444">detection</text>
+  </g>
+  <g>
+    <rect x="24" y="673" width="156" height="90" rx="3" fill="#ffccbc" stroke="#e65100"/>
+    <text x="102" y="697" font-size="9" font-weight="bold" text-anchor="middle" fill="#bf360c">L1 OPES</text>
+    <text x="102" y="715" font-size="8" text-anchor="middle" fill="#444444">conditional</text>
+    <text x="102" y="729" font-size="8" text-anchor="middle" fill="#444444">zero-interrupt</text>
+  </g>
+  <line x1="102" y1="231" x2="102" y2="327" stroke="#e65100" stroke-width="1.6" marker-end="url(#arrowO)"/>
+  <line x1="102" y1="419" x2="102" y2="515" stroke="#e65100" stroke-width="1.6" marker-end="url(#arrowO)"/>
+  <line x1="102" y1="607" x2="102" y2="673" stroke="#e65100" stroke-width="1.6" marker-end="url(#arrowO)"/>
+
+  <!-- ===== Cross-layer arrows ===== -->
+  <!-- T5 (Layer2) implements OPES (Layer1) -->
+  <line x1="1224" y1="440" x2="1224" y2="518" stroke="#555555" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="1232" y="482" font-size="7.5" fill="#555555">implements</text>
+  <!-- right-margin dashed cross-layer influence -->
+  <line x1="1356" y1="200" x2="1356" y2="758" stroke="#999999" stroke-width="1.3" stroke-dasharray="5,3" marker-end="url(#arrowD)"/>
+  <text x="1356" y="790" font-size="7.5" text-anchor="middle" fill="#777777">cross-layer</text>
+  <text x="1356" y="800" font-size="7.5" text-anchor="middle" fill="#777777">influence</text>
+
+  <!-- ===== Legend (bottom) ===== -->
+  <rect x="190" y="804" width="1192" height="160" rx="5" fill="#f5f5f5" stroke="#bbbbbb"/>
+  <text x="205" y="824" font-size="10" font-weight="bold" fill="#333333">Legend</text>
+  <g>
+    <rect x="205" y="836" width="22" height="16" rx="2" fill="#ffffff" stroke="#c62828" stroke-width="1.3"/>
+    <text x="235" y="848" font-size="9" fill="#333333">Red box = design innovation (by category)</text>
+  </g>
+  <g>
+    <rect x="205" y="860" width="22" height="16" rx="2" fill="#e3f2fd" stroke="#1565c0"/>
+    <text x="235" y="872" font-size="9" fill="#333333">Blue / Green / Purple / Teal = Layer-2 theorem components</text>
+  </g>
+  <g>
+    <rect x="205" y="884" width="22" height="16" rx="2" fill="#e8f5e9" stroke="#2e7d32"/>
+    <text x="235" y="896" font-size="9" fill="#333333">Green chain = theorem progression pi1-pi2-pi3-pi4</text>
+  </g>
+  <g>
+    <rect x="700" y="836" width="22" height="16" rx="2" fill="#ffe0b2" stroke="#e65100"/>
+    <text x="730" y="848" font-size="9" fill="#333333">Orange chain (left) = defence-in-depth (4-layer DoS)</text>
+  </g>
+  <g>
+    <line x1="205" y1="916" x2="227" y2="916" stroke="#555555" stroke-width="1.6" marker-end="url(#arrow)"/>
+    <text x="235" y="919" font-size="9" fill="#333333">Solid arrow = implements / derives</text>
+  </g>
+  <g>
+    <line x1="700" y1="916" x2="722" y2="916" stroke="#999999" stroke-width="1.3" stroke-dasharray="5,3" marker-end="url(#arrowD)"/>
+    <text x="730" y="919" font-size="9" fill="#333333">Dashed arrow = cross-layer influence</text>
+  </g>
+</svg>
